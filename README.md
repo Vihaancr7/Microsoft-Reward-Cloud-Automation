@@ -1,6 +1,6 @@
 # Microsoft Reward Cloud Automation
 
-Automatically earn your daily Bing & Microsoft Rewards points in the cloud every morning—even when your PC is completely shut down. No credit card, phone number, or daily maintenance required. Powered by [TheNetsky/Microsoft-Rewards-Script](https://github.com).
+Automatically earn your daily Bing & Microsoft Rewards points in the cloud every morning—even when your PC is completely shut down. No credit card, phone number, or daily maintenance required.
 
 > **Important Privacy Rule:** Always set your copied repository to **Private** before adding secrets or running the workflow. On a Public repository, anyone on the internet can click the **Actions** tab and view your live run logs.
 
@@ -61,6 +61,12 @@ GitHub Secrets encrypts your email, password, and 2FA key so nobody—not even y
 * **2nd Account:** `ACCOUNT_2_EMAIL`, `ACCOUNT_2_PASSWORD`, `ACCOUNT_2_TOTP`
 * **3rd Account:** `ACCOUNT_3_EMAIL`, `ACCOUNT_3_PASSWORD`, `ACCOUNT_3_TOTP`
 * **4th Account:** `ACCOUNT_4_EMAIL`, `ACCOUNT_4_PASSWORD`, `ACCOUNT_4_TOTP`
+* **5th Account:** `ACCOUNT_5_EMAIL`, `ACCOUNT_5_PASSWORD`, `ACCOUNT_5_TOTP`
+* **6th Account:** `ACCOUNT_6_EMAIL`, `ACCOUNT_6_PASSWORD`, `ACCOUNT_6_TOTP`
+* **7th Account:** `ACCOUNT_7_EMAIL`, `ACCOUNT_7_PASSWORD`, `ACCOUNT_7_TOTP`
+* **8th Account:** `ACCOUNT_8_EMAIL`, `ACCOUNT_8_PASSWORD`, `ACCOUNT_8_TOTP`
+* **9th Account:** `ACCOUNT_9_EMAIL`, `ACCOUNT_9_PASSWORD`, `ACCOUNT_9_TOTP`
+* **10th Account:** `ACCOUNT_10_EMAIL`, `ACCOUNT_10_PASSWORD`, `ACCOUNT_10_TOTP`
 
 ---
 
