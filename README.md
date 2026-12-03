@@ -57,7 +57,7 @@ GitHub Secrets encrypts your email, password, and 2FA key so nobody—not even y
 | `ACCOUNT_1_PASSWORD` | Your Microsoft password | `MySecretPass123` |
 | `ACCOUNT_1_TOTP` | Your 2FA Secret key *(with NO spaces)* | `tb2z4smpc7nstbjb` |
 
-**Want to run multiple accounts?** This workflow supports up to **4 accounts** out of the box. Just repeat Step 2 & Step 3 using:
+**Want to run multiple accounts?** This workflow supports up to **10 accounts** out of the box. Just repeat Step 2 & Step 3 using:
 * **2nd Account:** `ACCOUNT_2_EMAIL`, `ACCOUNT_2_PASSWORD`, `ACCOUNT_2_TOTP`
 * **3rd Account:** `ACCOUNT_3_EMAIL`, `ACCOUNT_3_PASSWORD`, `ACCOUNT_3_TOTP`
 * **4th Account:** `ACCOUNT_4_EMAIL`, `ACCOUNT_4_PASSWORD`, `ACCOUNT_4_TOTP`
