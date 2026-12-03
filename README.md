@@ -18,7 +18,7 @@ Every morning at **7:30 AM IST (`02:00 UTC`)**, GitHub's cloud servers wake up a
 
 ---
 
-## Complete Step-by-Step Setup Guide (5 Minutes)
+## Complete Step-by-Step Setup Guide 
 
 ### Step 1: Create Your Own Private Copy
 1. Click the green **Use this template** button at the top-right of this page -> click **Create a new repository**. *(Do not use **Fork**, because GitHub does not allow forks of public repositories to be made Private.)*
