@@ -93,9 +93,9 @@ Automating Microsoft Rewards is against Microsoft's Terms of Service. Running 1�
 
 ---
 
-## Video Tutorial
+## Video Tutorials
 
-New to GitHub Actions? Watch these short, verified walkthroughs showing how to add your secrets in GitHub Settings:
+Need a visual guide for the two main setup steps? Watch these short walkthroughs:
 
-* **How to Create Secrets in GitHub Actions (YouTube):** [Watch Short Guide](https://www.youtube.com/watch?v=TWW-Eg1UNKM)
-* **Secrets & Environment Variables in GitHub Actions (YouTube):** [Watch Walkthrough](https://www.youtube.com/watch?v=1mKJjQStGmg)
+* **Step 2 — How to Get Your Microsoft Authenticator Secret Key (TOTP):** [Watch on YouTube](https://www.youtube.com/watch?v=LU0oFz6BdnE)
+* **Step 3 — How to Add Repository Secrets in GitHub Actions:** [Watch on YouTube](https://www.youtube.com/watch?v=TWW-Eg1UNKM)
