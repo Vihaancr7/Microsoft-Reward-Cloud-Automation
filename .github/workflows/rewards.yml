@@ -1,0 +1,59 @@
+name: Daily Rewards
+
+on:
+  schedule:
+    # Runs daily at 7:30 AM IST (02:00 UTC)
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  farm-points:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - name: Checkout Repo
+        uses: actions/checkout@v4
+
+      - name: Restore Login Cookies
+        uses: actions/cache@v4
+        with:
+          path: sessions
+          key: rewards-session-${{ github.run_id }}
+          restore-keys: |
+            rewards-session-
+
+      - name: Run Rewards Bot
+        run: |
+          mkdir -p sessions config
+          sudo chmod -R 777 sessions config
+          timeout 25m docker run --rm \
+            -e TZ=Asia/Kolkata \
+            -e RUN_ON_START=true \
+            -e CRON_SCHEDULE="0 7 * * *" \
+            -e ACCOUNT_1_EMAIL="${{ secrets.ACCOUNT_1_EMAIL }}" \
+            -e ACCOUNT_1_PASSWORD="${{ secrets.ACCOUNT_1_PASSWORD }}" \
+            -e ACCOUNT_1_TOTP="${{ secrets.ACCOUNT_1_TOTP }}" \
+            -e ACCOUNT_2_EMAIL="${{ secrets.ACCOUNT_2_EMAIL }}" \
+            -e ACCOUNT_2_PASSWORD="${{ secrets.ACCOUNT_2_PASSWORD }}" \
+            -e ACCOUNT_2_TOTP="${{ secrets.ACCOUNT_2_TOTP }}" \
+            -e ACCOUNT_3_EMAIL="${{ secrets.ACCOUNT_3_EMAIL }}" \
+            -e ACCOUNT_3_PASSWORD="${{ secrets.ACCOUNT_3_PASSWORD }}" \
+            -e ACCOUNT_3_TOTP="${{ secrets.ACCOUNT_3_TOTP }}" \
+            -e ACCOUNT_4_EMAIL="${{ secrets.ACCOUNT_4_EMAIL }}" \
+            -e ACCOUNT_4_PASSWORD="${{ secrets.ACCOUNT_4_PASSWORD }}" \
+            -e ACCOUNT_4_TOTP="${{ secrets.ACCOUNT_4_TOTP }}" \
+            -v $(pwd)/sessions:/usr/src/microsoft-rewards-script/sessions \
+            -v $(pwd)/config:/usr/src/microsoft-rewards-script/config \
+            ghcr.io/thenetsky/microsoft-rewards-script:5 || true
+          sudo chmod -R 777 sessions config
+
+      - name: Keep Repo Active Forever
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@://github.com"
+          git commit --allow-empty -m "Keep workflow active"
+          git push
