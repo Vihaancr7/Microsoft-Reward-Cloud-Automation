@@ -2,9 +2,12 @@ name: Daily Rewards
 
 on:
   schedule:
-    # Runs daily at 7:30 AM IST (02:00 UTC)
+    # Runs automatically every morning at 7:30 AM IST (02:00 UTC)
     - cron: '0 2 * * *'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -45,6 +48,7 @@ jobs:
       - name: Keep Repo Active Forever
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@://github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
           git commit --allow-empty -m "Keep workflow active"
           git push
