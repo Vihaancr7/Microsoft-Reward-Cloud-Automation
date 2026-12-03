@@ -97,5 +97,5 @@ Automating Microsoft Rewards is against Microsoft's Terms of Service. Running 1�
 
 Need a visual guide for the two main setup steps? Watch these short walkthroughs:
 
-* **Step 2 — How to Get Your Microsoft Authenticator Secret Key (TOTP):** [Watch on YouTube](https://www.youtube.com/watch?v=LU0oFz6BdnE)
+* **Step 2 — How to Get Your Microsoft Authenticator Secret Key (TOTP):** [Watch PC Guide on YouTube](https://www.youtube.com/watch?v=9COXP9ZywQM)
 * **Step 3 — How to Add Repository Secrets in GitHub Actions:** [Watch on YouTube](https://www.youtube.com/watch?v=TWW-Eg1UNKM)
