@@ -46,6 +46,24 @@ jobs:
             -e ACCOUNT_4_EMAIL="${{ secrets.ACCOUNT_4_EMAIL }}" \
             -e ACCOUNT_4_PASSWORD="${{ secrets.ACCOUNT_4_PASSWORD }}" \
             -e ACCOUNT_4_TOTP="${{ secrets.ACCOUNT_4_TOTP }}" \
+            -e ACCOUNT_5_EMAIL="${{ secrets.ACCOUNT_4_EMAIL }}" \
+            -e ACCOUNT_5_PASSWORD="${{ secrets.ACCOUNT_4_PASSWORD }}" \
+            -e ACCOUNT_5_TOTP="${{ secrets.ACCOUNT_4_TOTP }}" \
+            -e ACCOUNT_6_EMAIL="${{ secrets.ACCOUNT_4_EMAIL }}" \
+            -e ACCOUNT_6_PASSWORD="${{ secrets.ACCOUNT_4_PASSWORD }}" \
+            -e ACCOUNT_6_TOTP="${{ secrets.ACCOUNT_4_TOTP }}" \
+            -e ACCOUNT_7_EMAIL="${{ secrets.ACCOUNT_4_EMAIL }}" \
+            -e ACCOUNT_7_PASSWORD="${{ secrets.ACCOUNT_4_PASSWORD }}" \
+            -e ACCOUNT_7_TOTP="${{ secrets.ACCOUNT_4_TOTP }}" \
+            -e ACCOUNT_8_EMAIL="${{ secrets.ACCOUNT_4_EMAIL }}" \
+            -e ACCOUNT_8_PASSWORD="${{ secrets.ACCOUNT_4_PASSWORD }}" \
+            -e ACCOUNT_8_TOTP="${{ secrets.ACCOUNT_4_TOTP }}" \
+            -e ACCOUNT_9_EMAIL="${{ secrets.ACCOUNT_4_EMAIL }}" \
+            -e ACCOUNT_9_PASSWORD="${{ secrets.ACCOUNT_4_PASSWORD }}" \
+            -e ACCOUNT_9_TOTP="${{ secrets.ACCOUNT_4_TOTP }}" \
+            -e ACCOUNT_10_EMAIL="${{ secrets.ACCOUNT_4_EMAIL }}" \
+            -e ACCOUNT_10_PASSWORD="${{ secrets.ACCOUNT_4_PASSWORD }}" \
+            -e ACCOUNT_10_TOTP="${{ secrets.ACCOUNT_4_TOTP }}" \
             -v $(pwd)/sessions:/usr/src/microsoft-rewards-script/sessions \
             -v $(pwd)/config:/usr/src/microsoft-rewards-script/config \
             ghcr.io/thenetsky/microsoft-rewards-script:5 || true
