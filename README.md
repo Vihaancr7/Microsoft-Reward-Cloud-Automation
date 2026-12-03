@@ -2,7 +2,7 @@
 
 Automatically earn your daily Bing & Microsoft Rewards points in the cloud every morning—even when your PC is completely shut down. No credit card, phone number, or daily maintenance required.
 
-> **Important Privacy Rule:** Always set your copied repository to **Private** before adding secrets or running the workflow. On a Public repository, anyone on the internet can click the **Actions** tab and view your live run logs.
+> **Important Privacy Rule:** Always create your copy as a **Private** repository using **Use this template** before adding secrets or running the workflow. On a Public repository, anyone on the internet can click the **Actions** tab and view your live run logs.
 
 ---
 
@@ -21,7 +21,7 @@ Every morning at **7:30 AM IST (`02:00 UTC`)**, GitHub's cloud servers wake up a
 ## Complete Step-by-Step Setup Guide (5 Minutes)
 
 ### Step 1: Create Your Own Private Copy
-1. Click the green **Use this template** button at the top-right of this page -> click **Create a new repository** *(or click **Fork** if you don't see the template button)*.
+1. Click the green **Use this template** button at the top-right of this page -> click **Create a new repository**. *(Do not use **Fork**, because GitHub does not allow forks of public repositories to be made Private.)*
 2. Give your repository any name you like (for example: `my-bing-points`).
 3. **Crucial:** Select **Private** under visibility.
 4. Click **Create repository**.
@@ -31,7 +31,7 @@ Every morning at **7:30 AM IST (`02:00 UTC`)**, GitHub's cloud servers wake up a
 ### Step 2: Get Your 2FA Authenticator Secret Key
 Because cloud servers run from a new location, Microsoft will block the bot with an *"Enter the code sent to your email"* screen unless you add a 2FA Authenticator key.
 
-1. Open [://microsoft.com](https://://microsoft.com) in your browser and sign into your Microsoft account.
+1. Open [microsoft.com](https://microsoft.com) in your browser and sign into your Microsoft account.
 2. Click **Manage how I sign in** (or **Advanced security options**).
 3. Click **Add a new way to sign in or verify** -> choose **Use an app**.
 4. When the QR code appears, **do not scan it**—click **"Can't scan the QR code?"** right underneath the QR code.
@@ -57,27 +57,19 @@ GitHub Secrets encrypts your email, password, and 2FA key so nobody—not even y
 | `ACCOUNT_1_PASSWORD` | Your Microsoft password | `MySecretPass123` |
 | `ACCOUNT_1_TOTP` | Your 2FA Secret key *(with NO spaces)* | `tb2z4smpc7nstbjb` |
 
-**Want to run multiple accounts?** This workflow supports up to **10 accounts** out of the box. Just repeat Step 2 & Step 3 using:
+**Want to run multiple accounts?** This workflow supports up to **4 accounts** out of the box. Just repeat Step 2 & Step 3 using:
 * **2nd Account:** `ACCOUNT_2_EMAIL`, `ACCOUNT_2_PASSWORD`, `ACCOUNT_2_TOTP`
 * **3rd Account:** `ACCOUNT_3_EMAIL`, `ACCOUNT_3_PASSWORD`, `ACCOUNT_3_TOTP`
 * **4th Account:** `ACCOUNT_4_EMAIL`, `ACCOUNT_4_PASSWORD`, `ACCOUNT_4_TOTP`
-* **5th Account:** `ACCOUNT_5_EMAIL`, `ACCOUNT_5_PASSWORD`, `ACCOUNT_5_TOTP`
-* **6th Account:** `ACCOUNT_6_EMAIL`, `ACCOUNT_6_PASSWORD`, `ACCOUNT_6_TOTP`
-* **7th Account:** `ACCOUNT_7_EMAIL`, `ACCOUNT_7_PASSWORD`, `ACCOUNT_7_TOTP`
-* **8th Account:** `ACCOUNT_8_EMAIL`, `ACCOUNT_8_PASSWORD`, `ACCOUNT_8_TOTP`
-* **9th Account:** `ACCOUNT_9_EMAIL`, `ACCOUNT_9_PASSWORD`, `ACCOUNT_9_TOTP`
-* **10th Account:** `ACCOUNT_10_EMAIL`, `ACCOUNT_10_PASSWORD`, `ACCOUNT_10_TOTP`
 
 ---
 
-### Step 4: Enable Auto-Keepalive Permissions & Start the Bot
-GitHub automatically disables scheduled tasks after 60 days if a repository has no new commits. This workflow includes an automatic keep-alive step, which needs write permission:
+### Step 4: Start the Bot
+GitHub automatically disables scheduled tasks after 60 days if a repository has no new commits. This workflow already includes built-in write permissions and an automatic daily keep-alive commit so it never expires.
 
-1. Go to **Settings** -> **Actions** -> **General** (on the left sidebar).
-2. Scroll all the way down to **Workflow permissions**.
-3. Select **Read and write permissions** and click **Save**.
-4. Now click the **Actions** tab at the top of your repository.
-5. On the left sidebar, click **Daily Rewards** -> click **Run workflow** (on the right) -> click the green **Run workflow** button.
+1. Click the **Actions** tab at the top of your repository.
+2. On the left sidebar, click **Daily Rewards**.
+3. Click **Run workflow** (on the right) -> click the green **Run workflow** button.
 
 **You're completely done!** Watch the first run finish (takes ~5–25 minutes depending on how many accounts you added). Once it turns green, you can shut down your PC—your bot will run automatically every morning at **7:30 AM IST (`02:00 UTC`)** with zero maintenance.
 
@@ -94,7 +86,7 @@ Open `.github/workflows/rewards.yml`, click the pencil icon, and edit the `cron:
 **Why did my run fail or say "Invalid TOTP"?**
 Make sure you removed all spaces from your `ACCOUNT_X_TOTP` secret key (use `tb2z4smpc7nstbjb` instead of `tb2z 4smp c7ns tbjb`), and make sure you clicked **Next** on Microsoft's security page after entering the 6-digit verification code so 2FA was actually saved.
 
-**Is it safe to run 4 accounts at once?**
+**Is it safe to run multiple accounts at once?**
 Automating Microsoft Rewards is against Microsoft's Terms of Service. Running 1–2 accounts is much safer than running 4 accounts from the same cloud IP. Always test with secondary accounts first, and pause the workflow for 24 hours before redeeming a gift card manually from your home browser.
 
 ---
