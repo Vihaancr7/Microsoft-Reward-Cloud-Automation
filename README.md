@@ -95,7 +95,7 @@ Automating Microsoft Rewards is against Microsoft's Terms of Service. Running 1â
 
 ## Video Tutorial
 
-New to GitHub Actions? Watch these short beginner walkthroughs on how GitHub Actions secrets and Microsoft Rewards automation work:
+New to GitHub Actions? Watch these short, verified walkthroughs showing how to add your secrets in GitHub Settings:
 
-* **GitHub Actions Beginner Walkthrough (YouTube):** [Watch Step-by-Step Demo](https://youtube.com)
-* **Microsoft Rewards Bot Setup & FAQ Walkthrough (YouTube):** [Watch Setup Guide](https://youtube.com)
+* **How to Create Secrets in GitHub Actions (YouTube):** [Watch Short Guide](https://www.youtube.com/watch?v=TWW-Eg1UNKM)
+* **Secrets & Environment Variables in GitHub Actions (YouTube):** [Watch Walkthrough](https://www.youtube.com/watch?v=1mKJjQStGmg)
